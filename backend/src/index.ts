@@ -4,6 +4,7 @@ import express from "express";
 import cors from "cors";
 
 import prisma from "./config/prisma.config.js";
+import cookieParser from 'cookie-parser';
 
 import authRoutes
   from "./routes/auth.routes.js";
@@ -31,7 +32,7 @@ app.use(
 );
 
 app.use(express.json());
-
+app.use(cookieParser());
 app.disable("x-powered-by");
 app.use((_req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
