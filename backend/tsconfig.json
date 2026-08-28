@@ -2,7 +2,11 @@
   // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
     // File Layout
+<<<<<<< HEAD
     "rootDir": "./src",
+=======
+     "rootDir": "./src",
+>>>>>>> 5ce0566ae97ba1be128866a969f13bcaa936e5f1
      "outDir": "./dist",
 
     // Environment Settings

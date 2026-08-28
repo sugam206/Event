@@ -4,6 +4,7 @@ import express from "express";
 import cors from "cors";
 
 import prisma from "./config/prisma.config.js";
+import cookieParser from 'cookie-parser';
 
 import authRoutes
   from "./routes/auth.routes.js";
@@ -23,17 +24,15 @@ const PORT =
 app.use(
   cors({
     origin: [
-      "http://localhost:3000",
-      "http://localhost:5173",
-      "http://127.0.0.1:3000",
-      "http://127.0.0.1:5173",
+      "https://even-iccv.onrender.com",
+
     ],
     credentials: true,
   })
 );
 
 app.use(express.json());
-
+app.use(cookieParser());
 app.disable("x-powered-by");
 app.use((_req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
