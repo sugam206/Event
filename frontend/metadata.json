@@ -1,0 +1,6 @@
+{
+  "name": "EventPulse - Tech Meetup 2026",
+  "description": "Tech conference and ticketing platform for Tech Meetup 2026, featuring attendee booking passes and complete organization management portal for event creation, ticket pricing, public links, and real-time booking rosters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
