@@ -23,7 +23,7 @@ const PORT =
 app.use(
   cors({
     origin: [
-      "https://even-iccv.onrender.com/",
+      "https://even-iccv.onrender.com",
 
     ],
     credentials: true,
