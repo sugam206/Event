@@ -1,20 +1,59 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Event & Ticket Booking Platform
 
-# Run and deploy your AI Studio app
+A full-stack event booking platform where **organizers create and manage events**, while **visitors can book tickets without creating an account**.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/f316cedc-eafd-404e-9c5b-493819465042
+* Organizer register/login with JWT
+* Create, edit, delete, and publish events
+* Create ticket types and set prices/capacity
+* Public event pages
+* Guest checkout
+* eSewa payment
+* Booking management
+* PostgreSQL database with Prisma
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+**Frontend:** React, TypeScript
+**Backend:** Node.js, Express, TypeScript
+**Database:** PostgreSQL, Prisma
+**Authentication:** JWT
+**Payment:** eSewa
 
+## Core Models
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```text
+User
+Organization
+Event
+TicketTier
+Booking
+BookingItem
+Payment
+```
+
+## Basic Flow
+
+```text
+Organizer
+→ Create Event
+→ Add Tickets
+→ Publish
+
+Visitor
+→ View Event
+→ Select Ticket
+→ Checkout
+→ eSewa
+→ Booking Confirmation
+```
+
+## Setup
+
+```bash
+npm install
+npx prisma generate
+npx prisma migrate dev
+npm run dev
+```
